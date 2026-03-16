@@ -1,0 +1,36 @@
+# IDE / 编辑器
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+
+# Python
+.venv/
+venv/
+__pycache__/
+*.pyc
+*.pyo
+*.egg-info/
+dist/
+build/
+
+# 系统文件
+.DS_Store
+Thumbs.db
+
+# AI / 工具目录
+.claude/
+.gemini/
+./output
+output
+
+# 环境变量（含敏感信息）
+.env
+
+# 历史遗留目录
+weixin_articles/
+weixin_json/
+
+# 数据输出目录（按需取消注释以跟踪输出）
+# output/
